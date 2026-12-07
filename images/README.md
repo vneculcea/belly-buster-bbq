@@ -12,3 +12,10 @@ Resized to 1600px on the long side, location data stripped.
 
 To add a gallery photo: put the JPG here and copy one of the `<a>` lines in `gallery.html`.
 A photo used on the home page should not also be in the gallery.
+
+## Logo
+| File | Use |
+|---|---|
+| logo.png | Full logo (transparent background), shown in the hero and footer on an off-white circle |
+| logo-mark.png | Bull-head badge used in the header |
+| favicon.png, apple-touch-icon.png | Browser tab and phone home-screen icons |
