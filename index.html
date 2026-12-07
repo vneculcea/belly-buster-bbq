@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Belly Buster BBQ | Texas-style barbecue in Chicagoland</title>
+  <meta name="description" content="Texas-style brisket, ribs and sausage smoked on an offset pit in the Chicagoland area. Pre-orders, catering and pop-ups.">
+  <meta property="og:title" content="Belly Buster BBQ">
+  <meta property="og:description" content="Texas-style barbecue in Chicagoland. Pre-orders, catering and pop-ups.">
+  <meta property="og:image" content="images/hero.jpg">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Belly Buster BBQ home">
+        <img src="images/logo.png" alt="" width="52" height="52" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'brand-mark',textContent:'BB'}))">
+        <span class="brand-name">Belly Buster BBQ</span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav id="nav" class="nav">
+        <a href="#menu">The meat</a>
+        <a href="#how">Pre-orders</a>
+        <a href="#catering">Catering</a>
+        <a href="#popups">Pop-ups</a>
+        <a href="#faq">FAQ</a>
+        <a class="btn btn-small" data-sms href="#">Text to order</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <h1 class="hero-title">
+            <span>Texas brisket.</span>
+            <span>Chicagoland smoke.</span>
+          </h1>
+          <p class="lede">Salt, pepper, oak and a long night on a big offset pit. We smoke in small batches for pre-orders, private events and pop-ups around Chicagoland.</p>
+          <div class="hero-actions">
+            <a class="btn" href="#drop">Reserve a brisket</a>
+            <a class="btn btn-ghost" href="#catering">Plan an event</a>
+          </div>
+        </div>
+
+        <aside class="ticket" id="drop" aria-live="polite">
+          <div class="ticket-head">
+            <span class="ticket-status" data-drop-status>Taking orders</span>
+          </div>
+          <h2 class="ticket-title" data-drop-title>Pre-order</h2>
+          <p class="ticket-note" data-drop-note></p>
+          <div class="slots" data-drop-slots>
+            <div class="slots-bar"><span data-slots-fill></span></div>
+            <p class="slots-label" data-slots-label></p>
+          </div>
+          <dl class="ticket-dates" data-drop-dates>
+            <div><dt>Order by</dt><dd data-drop-orderby></dd></div>
+            <div><dt>Pickup</dt><dd data-drop-pickup></dd></div>
+          </dl>
+          <a class="btn btn-block" data-sms data-sms-body="Hi! I'd like to reserve a brisket from the pre-order." href="#">Text to reserve</a>
+          <p class="ticket-foot">Texts go to <span data-phone></span>. We confirm every order personally.</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- PHOTO STRIP -->
+    <section class="strip" aria-label="Photos from the pit">
+      <figure class="ph ph-a"><img src="images/brisket-slice.jpg" alt="Sliced brisket with a black pepper bark and pink smoke ring" loading="lazy"></figure>
+      <figure class="ph ph-b"><img src="images/smoker.jpg" alt="The Belly Buster offset smoker on its trailer, fire lit" loading="lazy"></figure>
+      <figure class="ph ph-c"><img src="images/sausage.jpg" alt="Jalapeño cheese sausage links on the grate" loading="lazy"></figure>
+      <figure class="ph ph-d"><img src="images/ribs.jpg" alt="Pitmaster holding up a rack of smoked ribs" loading="lazy"></figure>
+    </section>
+
+    <!-- MENU BOARD -->
+    <section class="board" id="menu">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>What comes off the pit</h2>
+          <p>Everything is smoked over split oak. What's available changes with each cook, so text us to check.</p>
+        </div>
+        <ul class="board-list" data-menu></ul>
+      </div>
+    </section>
+
+    <!-- HOW PRE-ORDERS WORK -->
+    <section class="how" id="how">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>How pre-orders work</h2>
+          <p>We cook a limited number of briskets per drop. When the slots are gone, they're gone.</p>
+        </div>
+        <ol class="steps">
+          <li>
+            <h3>Text to claim a slot</h3>
+            <p>Send your name, what you want, and how many. We reply to confirm it's yours.</p>
+          </li>
+          <li>
+            <h3>Pay your deposit</h3>
+            <p>We send payment details with the confirmation. Your slot is held once the deposit lands.</p>
+          </li>
+          <li>
+            <h3>Pick it up hot</h3>
+            <p>Come by at your pickup window. It's wrapped in butcher paper with reheating notes.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- CATERING -->
+    <section class="catering" id="catering">
+      <div class="wrap catering-grid">
+        <div>
+          <h2>Bring the pit to your party</h2>
+          <p>Graduations, block parties, company lunches, weddings. We can drop off pans ready to serve, or roll the smoker out and cook on site.</p>
+          <ul class="ticks">
+            <li>Drop-off trays for groups of 20 and up</li>
+            <li>On-site smoking with the trailer pit</li>
+            <li>Sides, sauce, buns and serving gear on request</li>
+          </ul>
+        </div>
+        <form class="inquiry" data-inquiry novalidate>
+          <h3>Ask about a date</h3>
+          <label>Your name<input name="name" autocomplete="name" required></label>
+          <div class="row">
+            <label>Event date<input name="date" type="date" required></label>
+            <label>Guests<input name="guests" type="number" min="10" inputmode="numeric" required></label>
+          </div>
+          <label>Town<input name="town" autocomplete="address-level2"></label>
+          <label>Drop-off or on-site?
+            <select name="style">
+              <option>Drop-off trays</option>
+              <option>On-site smoker</option>
+              <option>Not sure yet</option>
+            </select>
+          </label>
+          <label>Anything else<textarea name="notes" rows="3" placeholder="Meats you want, timing, anything we should know"></textarea></label>
+          <p class="form-error" data-form-error role="alert" hidden></p>
+          <button class="btn btn-block" type="submit">Text this request</button>
+          <p class="form-hint">Opens your messages app with the details filled in.</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- POP-UPS -->
+    <section class="popups" id="popups">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Where to find us</h2>
+          <p>Pop-ups sell out, so get there early.</p>
+        </div>
+        <ul class="events" data-events></ul>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about">
+      <div class="wrap about-grid">
+        <figure class="ph ph-about"><img src="images/pitmaster.jpg" alt="The Belly Buster pitmaster at the smoker" loading="lazy"></figure>
+        <div>
+          <h2>One pit, one cook, no shortcuts</h2>
+          <p>Belly Buster started in a backyard with an offset smoker built to feed a crowd. The brisket is done the Central Texas way: just salt and pepper, a clean oak fire, and patience.</p>
+          <p>We're working toward a brick-and-mortar spot in Chicagoland. Until then, the pre-orders and pop-ups are how you get it.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq" id="faq">
+      <div class="wrap narrow">
+        <h2>Questions people ask</h2>
+        <details>
+          <summary>How much brisket do I need?</summary>
+          <p>Plan on about half a pound of cooked meat per adult when it's the main event. A whole brisket usually feeds 12 to 18 people.</p>
+        </details>
+        <details>
+          <summary>How do I reheat it?</summary>
+          <p>Keep it wrapped and warm it in a 250°F oven until the center reaches about 150°F. Slice right before serving, against the grain.</p>
+        </details>
+        <details>
+          <summary>Do you deliver?</summary>
+          <p>Catering orders can be delivered. Pre-orders are pickup only.</p>
+        </details>
+        <details>
+          <summary>How do I pay?</summary>
+          <p>We send payment options when we confirm your order.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>
+        <p class="footer-name">Belly Buster BBQ</p>
+        <p>Texas-style barbecue, Chicagoland area</p>
+      </div>
+      <div class="footer-links">
+        <a data-sms href="#">Text <span data-phone></span></a>
+        <a href="https://www.instagram.com/_bellybusterbbq/" rel="noopener" target="_blank">Instagram @_bellybusterbbq</a>
+      </div>
+      <p class="footer-small">© <span data-year></span> Belly Buster BBQ</p>
+    </div>
+  </footer>
+
+  <script src="site-config.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
