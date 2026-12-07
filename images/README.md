@@ -8,6 +8,7 @@ Resized to 1600px on the long side, location data stripped.
 | brisket-sliced.jpg | "The meat" section |
 | spread.jpg | Catering section |
 | ribs-pit.jpg | "Our story" section |
+| pitmaster.jpg | "Meet the pitmaster" band right under the hero (owner is center) |
 | brisket-pit.jpg, wings-pit.jpg, brisket-hand.jpg, slab-pup.jpg, ribs-board.jpg | gallery.html |
 
 To add a gallery photo: put the JPG here and copy one of the `<a>` lines in `gallery.html`.
