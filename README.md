@@ -1,17 +1,17 @@
 # Belly Buster BBQ website
 
-Static one-page site for Belly Buster BBQ (Texas-style barbecue, Chicagoland). Plain HTML, CSS and JavaScript with no build step.
+Simple one-page site: hero, menu, catering, gallery, footer. Plain HTML/CSS/JS, no build step.
+Theme: '67 Camaro — Bolero red, black vinyl, chrome trim, white rally stripes.
 
 ## Updating content
-Edit **`site-config.js`** for the things that change:
-- `drop`: the current pre-order (title, slots left, order-by and pickup dates). Set `open: false` between drops.
+Edit **`site-config.js`**:
+- `announcement`: the red badge at the top (current pre-order or next pop-up). `""` hides it.
 - `menu`: items and prices. An empty price shows "Text for price".
-- `events`: upcoming pop-ups. Past dates hide automatically.
 
-Photos go in `images/`. See `images/README.md` for the file names.
+Photos: see `images/README.md`.
 
 ## Ordering
-All "Text to order" buttons and the catering form open the visitor's messages app with a pre-filled text to (708) 715-4108. No backend is needed.
+Every order/catering button opens the visitor's messages app with a pre-filled text to (708) 715-4108.
 
 ## Hosting
-Turn on GitHub Pages (Settings → Pages → Deploy from branch → `main` / root), or connect the repo to Netlify.
+GitHub Pages (Settings → Pages → Deploy from branch → `main` / root).

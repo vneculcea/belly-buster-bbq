@@ -1,14 +1,13 @@
 # Photos
 
-Drop the client's original photos here with these exact names (JPG, about 1600px on the long side, under 400 KB each).
-Until a file exists, the site shows a labelled placeholder in its spot.
+All photos are resized to 1600px on the long side with location data stripped.
 
-| File | What it should show |
+| File | Where it's used |
 |---|---|
-| logo.png | The round Belly Buster BBQ logo (square, transparent or white background) |
-| hero.jpg | Used as the link preview image when the site is shared (1200x630) |
-| brisket-slice.jpg | Sliced brisket close-up, bark and smoke ring |
-| smoker.jpg | The trailer smoker, ideally with the fire lit |
-| sausage.jpg | Jalapeño cheese sausage on the grate |
-| ribs.jpg | Pitmaster holding up a rack of ribs |
-| pitmaster.jpg | Portrait-ish shot of the pitmaster at the smoker (for the About section) |
+| hero-ribs-fire.jpg | Hero background + link preview image |
+| brisket-sliced.jpg | Menu section |
+| spread.jpg | Catering section |
+| brisket-pit.jpg, ribs-pit.jpg, wings-pit.jpg, brisket-hand.jpg, slab-pup.jpg, ribs-board.jpg | Gallery |
+
+To add a gallery photo: put the JPG here and copy one of the `<a>` lines inside the gallery grid in `index.html`.
+A photo used on the main page should not also be in the gallery.
